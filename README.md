@@ -33,7 +33,7 @@ Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b
 &nbsp;
   <a href="https://www.tiktok.com/@fiandev11"><img src="https://api.iconify.design/simple-icons/tiktok.svg?color=%23ffffff" width="45" alt="TikTok"/></a> -->
   &nbsp;
-  <a href="mailto:bukanfirman11@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="45" alt="Email"/></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bukanfirman11@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="45" alt="Email"/></a>
 </p>
 
 ---
