@@ -27,12 +27,11 @@ Saya adalah <b>Full-Stack Web Developer</b> yang berpengalaman dalam membangun a
 Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b> ke dalam aplikasi web, dengan kemampuan <b>problem solving</b> yang adaptif.
 </p>
 <p align="center">
-  <a href="https://linkedin.com/in/firmanps">
-    <img src="https://img.shields.io/badge/LinkedIn-4FB2EE?style=flat-square&logo=linkedin&logoColor=0D1117"/>
-  </a>
-  <a href="https://instagram.com/firmansiburian__">
-    <img src="https://img.shields.io/badge/Instagram-4FB2EE?style=flat-square&logo=instagram&logoColor=0D1117"/>
-  </a>
+  <a href="https://linkedin.com/in/firmanps"><img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="https://instagram.com/firmansiburian__"><img src="https://skillicons.dev/icons?i=instagram" width="45" alt="Instagram"/></a>
+&nbsp;
+  <a href="https://www.tiktok.com/@fiandev11"><img src="https://api.iconify.design/simple-icons/tiktok.svg?color=%23ffffff" width="45" alt="TikTok"/></a>
 </p>
 
 ---
