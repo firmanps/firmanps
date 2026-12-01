@@ -1,17 +1,18 @@
 <!-- HEADER -->
 <div align="center">
-  <a href="https://firmanps.my.id" target="_blank">
+  <a href="https://firmanps.my.id">
     <img
       width="100%"
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Hi%20👋%2C%20I'm%20Firman%20Parulian%20S&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35"
+      src="https://capsule-render.vercel.app/api?type=waving&color=0:2176AE,100:4FB2EE&height=200&section=header&text=Hi%20👋%2C%20I'm%20Firman%20Parulian%20S&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35"
       alt="Profile Header"
     />
   </a>
 </div>
+
 <!-- TYPING ANIMATION -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Backend+Development+Enthusiast;Computer+Science+Graduate;Building+Scalable+Applications;Always+Learning+New+Technologies"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2500&pause=1200&color=4FB2EE&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Backend+Development+Enthusiast;Computer+Science+Graduate;Building+Scalable+Applications;Always+Learning+New+Technologies"
     alt="Typing Animation"
   />
 </p>
@@ -26,11 +27,11 @@ Saya adalah <b>Full-Stack Web Developer</b> yang berpengalaman dalam membangun a
 Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b> ke dalam aplikasi web, dengan kemampuan <b>problem solving</b> yang adaptif.
 </p>
 <p align="center">
-  <a href="https://linkedin.com/in/firmanps" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://linkedin.com/in/firmanps">
+    <img src="https://img.shields.io/badge/LinkedIn-4FB2EE?style=flat-square&logo=linkedin&logoColor=0D1117"/>
   </a>
-  <a href="https://instagram.com/firmansiburian__" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <a href="https://instagram.com/firmansiburian__">
+    <img src="https://img.shields.io/badge/Instagram-4FB2EE?style=flat-square&logo=instagram&logoColor=0D1117"/>
   </a>
 </p>
 
@@ -96,4 +97,9 @@ Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b
       alt="github contribution snake" />
   </picture>
 </div> -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=120&section=footer" />
+<!-- FOOTER -->
+<img
+  width="100%"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:2176AE,100:4FB2EE&height=120&section=footer"
+  alt="Profile Footer"
+/>
