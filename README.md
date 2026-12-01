@@ -28,10 +28,12 @@ Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b
 </p>
 <p align="center">
   <a href="https://linkedin.com/in/firmanps"><img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn"/></a>
-  &nbsp;
+  <!-- &nbsp;
   <a href="https://instagram.com/firmansiburian__"><img src="https://skillicons.dev/icons?i=instagram" width="45" alt="Instagram"/></a>
 &nbsp;
-  <a href="https://www.tiktok.com/@fiandev11"><img src="https://api.iconify.design/simple-icons/tiktok.svg?color=%23ffffff" width="45" alt="TikTok"/></a>
+  <a href="https://www.tiktok.com/@fiandev11"><img src="https://api.iconify.design/simple-icons/tiktok.svg?color=%23ffffff" width="45" alt="TikTok"/></a> -->
+  &nbsp;
+  <a href="mailto:bukanfirman11@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="45" alt="Email"/></a>
 </p>
 
 ---
