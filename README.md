@@ -34,8 +34,24 @@ Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b
 
 <h3 align="center">🧰 Tech Stack</h3>
 
+<h4 align="center">Frontend Development</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,js,ts,nestjs,prisma,postgres,mysql,tailwind,vscode,html,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,html,css" />
+</p>
+
+<h4 align="center">Backend Development</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,prisma" />
+</p>
+
+<h4 align="center">Database & Caching</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
+</p>
+
+<h4 align="center">DevOps & Tools</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,linux,postman,vscode" />
 </p>
 
 ---
