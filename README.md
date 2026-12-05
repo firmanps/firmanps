@@ -1,4 +1,3 @@
-<div style="background-image: url('./contribution-bg.svg')">
 <!-- HEADER -->
 <div align="center">
     <img
@@ -93,4 +92,3 @@ Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b
   src="https://capsule-render.vercel.app/api?type=waving&color=0:2176AE,100:4FB2EE&height=120&section=footer"
   alt="Profile Footer"
 /> -->
-</div>
