@@ -8,11 +8,9 @@
 </div>
 
 <!-- TYPING ANIMATION -->
+<!-- TYPING ANIMATION -->
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=400&size=20&duration=3000&pause=1200&color=39D353&center=true&vCenter=true&width=850&height=50&lines=Full-Stack+Web+Developer;Backend+Development+Enthusiast;Computer+Science;Building+Scalable+Applications;Always+Learning+New+Technologies"
-    alt="Typing Animation"
-  />
+  <img width="100%" src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=400&size=20&duration=3000&pause=1200&color=39D353&background=0D1117&center=true&vCenter=true&width=850&height=50&lines=Full-Stack+Web+Developer;Backend+Development+Enthusiast;Computer+Science;Building+Scalable+Applications;Always+Learning+New+Technologies" alt="Typing Animation" />
 </p>
 
 ---
@@ -56,16 +54,13 @@ Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b
 <p align="center">
   <a href="https://github.com/firmanps">
     <img height="180em"
-      src="https://github-stats-extended.vercel.app/api?username=firmanps&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="Firman's GitHub Stats" />
+      src="https://github-stats-extended.vercel.app/api?username=firmanps&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&ring_color=58A6FF&hide_border=true" alt="Firman's GitHub Stats" />
     <img height="180em"
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=firmanps&layout=compact&langs_count=8&theme=algolia" alt="Firman's Top Languages" />
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=firmanps&layout=compact&langs_count=8&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide_border=true" alt="Firman's Top Languages" />
   </a>
 </p>
-
-<h3 align="center">🔥 GitHub Streak</h3>
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=firmanps&theme=algolia&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=firmanps&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <!-- <p align="center">
@@ -92,3 +87,4 @@ Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b
   src="https://capsule-render.vercel.app/api?type=waving&color=0:2176AE,100:4FB2EE&height=120&section=footer"
   alt="Profile Footer"
 /> -->
+<!-- FOOTER -->
