@@ -1,18 +1,17 @@
+<div style="background-image: url('./contribution-bg.svg')">
 <!-- HEADER -->
 <div align="center">
-  <a href="https://firmanps.my.id">
     <img
       width="100%"
-      src="./firman-contribution.svg"
+      src="./firman-contribution-header.svg"
       alt="Hi, I'm Firman"
     />
-  </a>
 </div>
 
 <!-- TYPING ANIMATION -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2500&pause=1200&color=4FB2EE&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Backend+Development+Enthusiast;Computer+Science+Graduate;Building+Scalable+Applications;Always+Learning+New+Technologies"
+    src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=400&size=20&duration=3000&pause=1200&color=39D353&center=true&vCenter=true&width=850&height=50&lines=Full-Stack+Web+Developer;Backend+Development+Enthusiast;Computer+Science;Building+Scalable+Applications;Always+Learning+New+Technologies"
     alt="Typing Animation"
   />
 </p>
@@ -37,10 +36,6 @@ Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b
 </p>
 <p align="center">
   <a href="https://linkedin.com/in/firmanps"><img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn"/></a>
-  <!-- &nbsp;
-  <a href="https://instagram.com/firmansiburian__"><img src="https://skillicons.dev/icons?i=instagram" width="45" alt="Instagram"/></a>
-&nbsp;
-  <a href="https://www.tiktok.com/@fiandev11"><img src="https://api.iconify.design/simple-icons/tiktok.svg?color=%23ffffff" width="45" alt="TikTok"/></a> -->
   &nbsp;
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bukanfirman11@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="45" alt="Email"/></a>
 </p>
@@ -48,24 +43,10 @@ Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b
 ---
 
 <h3 align="center">🧰 Tech Stack</h3>
-
-<h4 align="center">Frontend Development</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,html,css" />
-</p>
-
-<h4 align="center">Backend Development</h4>
-<p align="center">
   <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,prisma" />
-</p>
-
-<h4 align="center">Database & Caching</h4>
-<p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
-</p>
-
-<h4 align="center">DevOps & Tools</h4>
-<p align="center">
   <img src="https://skillicons.dev/icons?i=docker,githubactions,git,linux,postman,vscode" />
 </p>
 
@@ -88,7 +69,6 @@ Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b
   <img src="https://streak-stats.demolab.com?user=firmanps&theme=algolia&hide_border=true" />
 </p>
 
----
 <!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=firmanps&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 </p> -->
@@ -108,8 +88,9 @@ Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b
   </picture>
 </div> -->
 <!-- FOOTER -->
-<img
+<!-- <img
   width="100%"
   src="https://capsule-render.vercel.app/api?type=waving&color=0:2176AE,100:4FB2EE&height=120&section=footer"
   alt="Profile Footer"
-/>
+/> -->
+</div>
