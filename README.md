@@ -3,8 +3,8 @@
   <a href="https://firmanps.my.id">
     <img
       width="100%"
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:2176AE,100:4FB2EE&height=200&section=header&text=Hi%20👋%2C%20I'm%20Firman%20Parulian%20S&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35"
-      alt="Profile Header"
+      src="./firman-contribution.svg"
+      alt="Hi, I'm Firman"
     />
   </a>
 </div>
