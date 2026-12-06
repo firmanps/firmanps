@@ -18,8 +18,20 @@
 
 ---
 
+<!-- ABOUT ME TITLE -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&center=true&vCenter=true&width=500&height=40&lines=About+Me" alt="About Me" />
+    <img
+      height="30"
+      width="30"
+      src="https://github.githubassets.com/images/icons/emoji/unicode/1f468-1f4bb.png"
+      alt=""
+    />
+  <img
+    height="30"
+    width="130"
+    src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&background=0D1117&center=true&vCenter=true&width=155&height=40&lines=About+Me"
+    alt="About Me"
+  />
 </p>
 
 <p align="center">
@@ -42,10 +54,23 @@
 </p>
 
 ---
-  
+
+<!-- Let's Connect -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&center=true&vCenter=true&width=500&height=40&lines=Let's+Connect!" alt="Let's Connect" />
+  <img
+    height="30"
+    width="30"
+    src="https://github.githubassets.com/images/icons/emoji/unicode/1f91d.png"
+    alt=""
+  />
+  <img
+    height="30"
+    width="185"
+    src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&background=0D1117&center=true&vCenter=true&width=220&height=40&lines=Let%27s+Connect"
+    alt="Let's Connect"
+  />
 </p>
+
 <p align="center">
 <samp>
   Open to job opportunities, collaborations, and exciting projects.
@@ -61,10 +86,22 @@
 </p>
 
 ---
-
+<!-- Tech Stack -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&center=true&vCenter=true&width=500&height=40&lines=Tech+Stack" alt="Tech Stack" />
+    <img
+      height="30"
+      width="30"
+      src="https://github.githubassets.com/images/icons/emoji/unicode/1f6e0.png"
+      alt=""
+    />
+  <img
+    height="30"
+    width="150"
+    src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&background=0D1117&center=true&vCenter=true&width=155&height=40&lines=Tech+Stack"
+    alt="About Me"
+  />
 </p>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,html,css" />
   <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,prisma" />
@@ -76,8 +113,20 @@
 
 <!-- GITHUB STATS -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&center=true&vCenter=true&width=500&height=40&lines=GitHub+Stats" alt="GitHub Stats" />
+  <img
+    height="30"
+    width="30"
+    src="https://github.githubassets.com/images/icons/emoji/unicode/1f4ca.png"
+    alt=""
+  />
+  <img
+    height="30"
+    width="170"
+    src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&background=0D1117&center=true&vCenter=true&width=205&height=40&lines=GitHub+Stats"
+    alt="GitHub Stats"
+  />
 </p>
+
 <p align="center">
   <img
     height="180"
