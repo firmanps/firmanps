@@ -11,37 +11,46 @@
 <p align="center">
   <img
     width="100%"
-    src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=400&size=20&duration=3000&pause=1200&color=39D353&background=0D1117&center=true&vCenter=true&width=850&height=50&lines=Informatics+Engineering+Graduate;Software+Development+Enthusiast;Exploring+How+Systems+Work;Passionate+About+Technology;Always+Learning+and+Building"
+    src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=400&size=20&duration=3000&pause=1200&color=39D353&background=00000000&center=true&vCenter=true&width=850&height=45&lines=Informatics+Engineering+Graduate;Software+Development+Enthusiast;Exploring+How+Systems+Work;Passionate+About+Technology;Always+Learning+and+Building"
     alt="Typing Animation"
   />
 </p>
 
 ---
 
-<!-- ABOUT ME -->
-<h3 align="center">👨‍💻 About Me</h3>
-
 <p align="center">
-  I am an <b>Informatics Engineering graduate</b> with a strong interest in
-  <b>Software Development</b>. I enjoy exploring different technologies,
-  understanding how systems work, and building solutions through programming.
+  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&center=true&vCenter=true&width=500&height=40&lines=About+Me" alt="About Me" />
 </p>
 
 <p align="center">
+<samp>
+  I am an <b>Informatics Engineering graduate</b> with a strong interest in
+  <b>Software Development</b>. I enjoy exploring different technologies,
+  understanding how systems work, and building solutions through programming.
+</samp>
+</p>
+
+<p align="center">
+<samp>
   My interests include <b>Backend Development</b>,
   <b>Frontend Development</b>, <b>Databases</b>,
   <b>Software Architecture</b>, and <b>Infrastructure</b>.
   To me, software development is not just about writing code,
   but also about understanding problems, designing solutions,
   and continuously learning new things.
+</samp>
 </p>
 
 ---
   
-<h3 align="center">Let's Connect!</h3>
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&center=true&vCenter=true&width=500&height=40&lines=Let's+Connect!" alt="Let's Connect" />
+</p>
+<p align="center">
+<samp>
   Open to job opportunities, collaborations, and exciting projects.
-  <br/>
+</samp>
+<br/>
   📧 <a href="mailto:bukanfirman11@gmail.com">bukanfirman11@gmail.com</a>
 </p>
 </p>
@@ -53,7 +62,9 @@
 
 ---
 
-<h3 align="center">🧰 Tech Stack</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&center=true&vCenter=true&width=500&height=40&lines=Tech+Stack" alt="Tech Stack" />
+</p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,html,css" />
   <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,prisma" />
@@ -63,18 +74,10 @@
 
 ---
 
-<!-- <h3 align="center">📊 GitHub Stats</h3> -->
-<!-- <p align="center">
-  <a href="https://github.com/firmanps">
-    <img height="180em"
-      src="https://github-stats-extended.vercel.app/api?username=firmanps&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&ring_color=58A6FF&hide_border=true" alt="Firman's GitHub Stats" />
-    <img height="180em"
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=firmanps&layout=compact&langs_count=8&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide_border=true" alt="Firman's Top Languages" />
-  </a>
-</p> -->
 <!-- GITHUB STATS -->
-<h3 align="center">📊 GitHub Stats</h3>
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=24&duration=1&repeat=false&color=39D353&center=true&vCenter=true&width=500&height=40&lines=GitHub+Stats" alt="GitHub Stats" />
+</p>
 <p align="center">
   <img
     height="180"
@@ -86,6 +89,15 @@
     alt="Most Used Languages"
   />
 </p>
+
+<!-- <p align="center">
+  <a href="https://github.com/firmanps">
+    <img height="180em"
+      src="https://github-stats-extended.vercel.app/api?username=firmanps&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&ring_color=58A6FF&hide_border=true" alt="Firman's GitHub Stats" />
+    <img height="180em"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=firmanps&layout=compact&langs_count=8&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide_border=true" alt="Firman's Top Languages" />
+  </a>
+</p> -->
 
 <!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=firmanps&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
