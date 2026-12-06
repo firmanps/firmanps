@@ -63,18 +63,28 @@
 
 ---
 
-<h3 align="center">📊 GitHub Stats</h3>
-
-<p align="center">
+<!-- <h3 align="center">📊 GitHub Stats</h3> -->
+<!-- <p align="center">
   <a href="https://github.com/firmanps">
     <img height="180em"
       src="https://github-stats-extended.vercel.app/api?username=firmanps&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&ring_color=58A6FF&hide_border=true" alt="Firman's GitHub Stats" />
     <img height="180em"
       src="https://github-stats-extended.vercel.app/api/top-langs/?username=firmanps&layout=compact&langs_count=8&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide_border=true" alt="Firman's Top Languages" />
   </a>
-</p>
+</p> -->
+<!-- GITHUB STATS -->
+<h3 align="center">📊 GitHub Stats</h3>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=firmanps&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img
+    height="180"
+    src="https://streak-stats.demolab.com?user=firmanps&theme=github-dark-blue&hide_border=true&background=0D1117"
+    alt="GitHub Streak"
+  /><img
+    height="180"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=firmanps&layout=compact&langs_count=8&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide_border=true"
+    alt="Most Used Languages"
+  />
 </p>
 
 <!-- <p align="center">
