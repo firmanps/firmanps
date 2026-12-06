@@ -8,19 +8,33 @@
 </div>
 
 <!-- TYPING ANIMATION -->
-<!-- TYPING ANIMATION -->
 <p align="center">
-  <img width="100%" src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=400&size=20&duration=3000&pause=1200&color=39D353&background=0D1117&center=true&vCenter=true&width=850&height=50&lines=Full-Stack+Web+Developer;Backend+Development+Enthusiast;Computer+Science;Building+Scalable+Applications;Always+Learning+New+Technologies" alt="Typing Animation" />
+  <img
+    width="100%"
+    src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=400&size=20&duration=3000&pause=1200&color=39D353&background=0D1117&center=true&vCenter=true&width=850&height=50&lines=Informatics+Engineering+Graduate;Software+Development+Enthusiast;Exploring+How+Systems+Work;Passionate+About+Technology;Always+Learning+and+Building"
+    alt="Typing Animation"
+  />
 </p>
 
 ---
 
+<!-- ABOUT ME -->
 <h3 align="center">👨‍💻 About Me</h3>
 
 <p align="center">
-Saya adalah <b>Full-Stack Web Developer</b> yang berpengalaman dalam membangun aplikasi web modern (<b>Next.js, React, Node.js, Nest.js, TypeScript</b>) secara <b>end-to-end</b>, mulai dari frontend, backend, API, database, hingga deployment.
-<br/>
-Saya juga terbiasa mengintegrasikan model <b>Machine Learning berbasis Python</b> ke dalam aplikasi web, dengan kemampuan <b>problem solving</b> yang adaptif.
+  I am an <b>Informatics Engineering graduate</b> with a strong interest in
+  <b>Software Development</b>. I enjoy exploring different technologies,
+  understanding how systems work, and building solutions through programming.
+</p>
+
+<p align="center">
+  My interests include <b>Backend Development</b>,
+  <b>Frontend Development</b>, <b>Databases</b>,
+  <b>Software Architecture</b>, and <b>Infrastructure</b>.
+  To me, software development is not just about writing code,
+  but also about understanding problems, designing solutions,
+  and continuously learning new things.
+</p>
 
 ---
   
