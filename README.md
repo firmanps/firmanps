@@ -171,4 +171,4 @@
   width="100%"
   src="https://capsule-render.vercel.app/api?type=waving&color=0:2176AE,100:4FB2EE&height=120&section=footer"
   alt="Profile Footer"
-/> -
+/>
